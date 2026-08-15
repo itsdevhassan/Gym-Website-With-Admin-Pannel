@@ -46,9 +46,6 @@ $map = get_setting($pdo, 'google_map', '');
         <?php endif; ?>
       </div>
     </div>
-    <div class="footer-bottom text-center small">
-      &copy; <?= date('Y') ?> <?= e($siteName) ?>. All Rights Reserved.
-    </div>
   </div>
 </footer>
 

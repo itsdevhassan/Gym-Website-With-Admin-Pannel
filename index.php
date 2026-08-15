@@ -29,7 +29,7 @@ include __DIR__ . '/includes/header.php';
         <div class="hero-slide" style="background:linear-gradient(135deg,#121612,#0a0d0a);">
           <div class="container hero-content">
             <h1>Welcome to <span class="highlight">Spark Gym</span></h1>
-            <p>Add banners from the Admin Panel to customize this section.</p>
+            
           </div>
         </div>
       </div>

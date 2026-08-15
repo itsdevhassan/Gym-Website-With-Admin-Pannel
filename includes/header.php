@@ -30,8 +30,8 @@ $favicon = get_setting($pdo, 'favicon', '');
 <!-- Custom Theme -->
 <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/style.css">
 </head>
-<body>
-
+<body class="container-fluid">
+ 
 <div id="pageLoadingBar"></div>
 <div id="preloader"><i class="fa-solid fa-dumbbell loader-dumbbell"></i></div>
 <script>
