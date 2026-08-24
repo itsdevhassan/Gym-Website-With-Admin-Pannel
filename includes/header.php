@@ -65,9 +65,7 @@ $favicon = get_setting($pdo, 'favicon', '');
         <li class="nav-item"><a class="nav-link <?= $activePage === 'about' ? 'active' : '' ?>" href="<?= BASE_URL ?>/about.php">About</a></li>
         <li class="nav-item"><a class="nav-link <?= $activePage === 'gallery' ? 'active' : '' ?>" href="<?= BASE_URL ?>/gallery.php">Gallery</a></li>
         <li class="nav-item"><a class="nav-link <?= $activePage === 'contact' ? 'active' : '' ?>" href="<?= BASE_URL ?>/contact.php">Contact</a></li>
-        <li class="nav-item ms-lg-3">
-          <a href="<?= BASE_URL ?>/login.php" class="btn btn-hulk btn-sm px-4">Sign In</a>
-        </li>
+  
       </ul>
     </div>
   </div>
